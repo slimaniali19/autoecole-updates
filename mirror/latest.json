@@ -298,7 +298,37 @@
      "mirror/v2026.11.26.1122/update_Lite_2026.11.26.1122.zip.part01"
     ]
    }
+  },
+  {
+   "version": "2026.12.12.1309",
+   "edition": "Full",
+   "date": "2026-12-12 13:15",
+   "notes": "h:\\kimis\\k3_clean\\.venv-1\\Scripts\\activate",
+   "url": "https://github.com/slimaniali19/autoecole-updates/releases/download/v2026.12.12.1309/update_Full_2026.12.12.1309.zip",
+   "sha256": "3600ce8dc4c3e9a6f4aae367b7f6911f1502e60231aac2126672483a0ec24391",
+   "size": 261720,
+   "mirror": {
+    "commit": "b37d07adbdf63c29a46180add958c1f55cc2702a",
+    "parts": [
+     "mirror/v2026.12.12.1309/update_Full_2026.12.12.1309.zip.part01"
+    ]
+   }
+  },
+  {
+   "version": "2026.12.12.1309",
+   "edition": "Lite",
+   "date": "2026-12-12 13:15",
+   "notes": "h:\\kimis\\k3_clean\\.venv-1\\Scripts\\activate",
+   "url": "https://github.com/slimaniali19/autoecole-updates/releases/download/v2026.12.12.1309/update_Lite_2026.12.12.1309.zip",
+   "sha256": "e112b009ba35f7227d31e680b3b8067ed52ef84212369aef75c269ad3bfc385a",
+   "size": 261731,
+   "mirror": {
+    "commit": "b37d07adbdf63c29a46180add958c1f55cc2702a",
+    "parts": [
+     "mirror/v2026.12.12.1309/update_Lite_2026.12.12.1309.zip.part01"
+    ]
+   }
   }
  ],
- "sig2": "bETqJi9789LSQKjuRtzUjIb2ErmOahnhZPCLQpRxxrV6oxlkZ2dfn3EdgMde_KCTkGLchaQCFLDTGcdavf2SCw"
+ "sig2": "NFFZjSxybklnjzF4FwYDtkZTCRbUEShl9NnLajvAhhc7IwGyRoT_GeYrZrNTqnGS3--5DXM6ulq2iqW3PIGnAg"
 }
