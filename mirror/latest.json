@@ -328,7 +328,37 @@
      "mirror/v2026.12.12.1309/update_Lite_2026.12.12.1309.zip.part01"
     ]
    }
+  },
+  {
+   "version": "2026.12.13.1904",
+   "edition": "Full",
+   "date": "2026-12-13 19:09",
+   "notes": "تصحيح افإحصائيات واسم المدرسة في الطباعة",
+   "url": "https://github.com/slimaniali19/autoecole-updates/releases/download/v2026.12.13.1904/update_Full_2026.12.13.1904.zip",
+   "sha256": "7be82e1965b1c7e38035ee6882358a070944c1d5455d39b8330f93f1da0f9c24",
+   "size": 17316,
+   "mirror": {
+    "commit": "054b59baa6f5271f9d18367aaab805d05ab990f3",
+    "parts": [
+     "mirror/v2026.12.13.1904/update_Full_2026.12.13.1904.zip.part01"
+    ]
+   }
+  },
+  {
+   "version": "2026.12.13.1904",
+   "edition": "Lite",
+   "date": "2026-12-13 19:09",
+   "notes": "تصحيح افإحصائيات واسم المدرسة في الطباعة",
+   "url": "https://github.com/slimaniali19/autoecole-updates/releases/download/v2026.12.13.1904/update_Lite_2026.12.13.1904.zip",
+   "sha256": "e0de6e857e8b73119d97c832067618c7c79c77b32da51bb4be7b21ae89364a02",
+   "size": 26038,
+   "mirror": {
+    "commit": "054b59baa6f5271f9d18367aaab805d05ab990f3",
+    "parts": [
+     "mirror/v2026.12.13.1904/update_Lite_2026.12.13.1904.zip.part01"
+    ]
+   }
   }
  ],
- "sig2": "NFFZjSxybklnjzF4FwYDtkZTCRbUEShl9NnLajvAhhc7IwGyRoT_GeYrZrNTqnGS3--5DXM6ulq2iqW3PIGnAg"
+ "sig2": "Lm-Lr4UEF6rg4Dh0KOVTEqEr0pIhvNNokb4qBYp2Yku06uIwm6Zw_N_cLIa60UNim5F0xW5iZFttbjjtRw7hCA"
 }
